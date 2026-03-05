@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# venv
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# data / outputs (대용량 데이터셋)
+data/
+data-in/
+data-out/
+*.jpg
+*.jpeg
+*.png
+
+# model artifacts
+*.keras
+*.h5
+*.pt
+*.pth
+*.onnx
+
+# OS/IDE
+.DS_Store
+.vscode/
